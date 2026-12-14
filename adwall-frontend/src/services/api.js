@@ -454,6 +454,8 @@ export const adminService = {
 // OTP
 // ────────────────────────────────────────
 export const otpService = {
+  sendRegisterOtp: (data) => api.post("/otp/send-register-otp", data),
+  verifyRegisterOtp: (data) => api.post("/otp/verify-register-otp", data),
   forgotPassword: (email) => api.post("/otp/forgot-password", { email }),
   resetPassword: (data) => api.post("/otp/reset-password", data),
   sendMobileOtp: (mobile) => api.post("/otp/send-mobile-otp", { mobile }),
